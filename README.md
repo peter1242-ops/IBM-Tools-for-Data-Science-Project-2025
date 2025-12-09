@@ -61,7 +61,7 @@ All screenshots of each assignment step are included in this repository and labe
 Click the link below to view the notebook:
 
 👉 **IBM Watson Studio Notebook:**  
-https://eu-gb.dataplatform.cloud.ibm.com/analytics/notebooks/v2/ffd4f8a0-9c2c-4300-817e-9a8707b13ba1/view?access_token=7ce23622e8e2931d92a524f95965ad20c1b15f20056bd9517d640170e6bf5f7f
+https://github.com/peter1242-ops/IBM-Tools-for-Data-Science-Project/blob/main/Final_Assignment.ipynb
 
 > ⚠️ Ensure the notebook remains publicly accessible for peer review.
 
